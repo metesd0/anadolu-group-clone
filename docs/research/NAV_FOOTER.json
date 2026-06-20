@@ -1,0 +1,247 @@
+{
+  "navLinks": [
+    {
+      "t": "TR",
+      "href": "/"
+    },
+    {
+      "t": "RU",
+      "href": "/ru"
+    },
+    {
+      "t": "TR",
+      "href": "/"
+    },
+    {
+      "t": "RU",
+      "href": "/ru"
+    },
+    {
+      "t": "About Us",
+      "href": "/en/about-us"
+    },
+    {
+      "t": "Our Values",
+      "href": "/en/our-values"
+    },
+    {
+      "t": "Honorary Chairmen",
+      "href": "/en/our-founders-honorary-chairmen/honorary-chairmen"
+    },
+    {
+      "t": "Message from the Chairman",
+      "href": "/en/message-from-the-chairman"
+    },
+    {
+      "t": "Message from CEO",
+      "href": "/en/message-from-ceo"
+    },
+    {
+      "t": "Management",
+      "href": "/en/management/board-of-directors"
+    },
+    {
+      "t": "Our Operations",
+      "href": "/en/the-map-of-our-operations"
+    },
+    {
+      "t": "Our History",
+      "href": "/en/history"
+    },
+    {
+      "t": "Retail Group",
+      "href": "/en/group-companies/retail-group"
+    },
+    {
+      "t": "Soft Drinks Group",
+      "href": "/en/group-companies/soft-drink-group"
+    },
+    {
+      "t": "Beer Group",
+      "href": "/en/group-companies/beer-group"
+    },
+    {
+      "t": "Automotive Group",
+      "href": "/en/group-companies/automotive-group"
+    },
+    {
+      "t": "Agribusiness, Energy and Industry Group",
+      "href": "/en/group-companies/agribusiness-energy-and-industry-group"
+    },
+    {
+      "t": "Social Organizations",
+      "href": "/en/group-companies/social-organizations"
+    },
+    {
+      "t": "Shareholders and Investor Relations",
+      "href": "/en/investor-relations/announcements"
+    },
+    {
+      "t": "Corporate Governance",
+      "href": "/en/investor-relations/general-assembly"
+    },
+    {
+      "t": "Strategy",
+      "href": "/en/sustainability"
+    },
+    {
+      "t": "Reports",
+      "href": "/en/sustainability/reports"
+    },
+    {
+      "t": "Policies & Procedures",
+      "href": "/en/sustainability/policies-procedures"
+    },
+    {
+      "t": "Our Foundation",
+      "href": "/en/anadolu-foundation/our-foundation"
+    },
+    {
+      "t": "Activities",
+      "href": "/en/anadolu-foundation/education"
+    },
+    {
+      "t": "Career at Anadolu Group",
+      "href": "/en/anadolu-group-career"
+    },
+    {
+      "t": "News From Anadolu Group",
+      "href": "/en/media-center/news-from-anadolu"
+    },
+    {
+      "t": "Contact",
+      "href": "/en/contact-us"
+    },
+    {
+      "t": "Protection of personal data",
+      "href": "/en/legals"
+    },
+    {
+      "t": "Information society services",
+      "href": "https://e-sirket.mkk.com.tr/?page=company&company=10356#"
+    }
+  ],
+  "footerLinks": [
+    {
+      "t": "About Us",
+      "href": "/en/about-us"
+    },
+    {
+      "t": "Our Values",
+      "href": "/en/our-values"
+    },
+    {
+      "t": "Honorary Chairmen",
+      "href": "/en/our-founders-honorary-chairmen/honorary-chairmen"
+    },
+    {
+      "t": "Message from the Chairman",
+      "href": "/en/message-from-the-chairman"
+    },
+    {
+      "t": "Message from CEO",
+      "href": "/en/message-from-ceo"
+    },
+    {
+      "t": "Management",
+      "href": "/en/management/board-of-directors"
+    },
+    {
+      "t": "Our Operations",
+      "href": "/en/the-map-of-our-operations"
+    },
+    {
+      "t": "Our History",
+      "href": "/en/history"
+    },
+    {
+      "t": "Retail Group",
+      "href": "/en/group-companies/retail-group"
+    },
+    {
+      "t": "Soft Drinks Group",
+      "href": "/en/group-companies/soft-drink-group"
+    },
+    {
+      "t": "Beer Group",
+      "href": "/en/group-companies/beer-group"
+    },
+    {
+      "t": "Automotive Group",
+      "href": "/en/group-companies/automotive-group"
+    },
+    {
+      "t": "Agribusiness, Energy and Industry Group",
+      "href": "/en/group-companies/agribusiness-energy-and-industry-group"
+    },
+    {
+      "t": "Social Organizations",
+      "href": "/en/group-companies/social-organizations"
+    },
+    {
+      "t": "Shareholders and Investor Relations",
+      "href": "/en/investor-relations/announcements"
+    },
+    {
+      "t": "Corporate Governance",
+      "href": "/en/investor-relations/general-assembly"
+    },
+    {
+      "t": "Strategy",
+      "href": "/en/sustainability"
+    },
+    {
+      "t": "Reports",
+      "href": "/en/sustainability/reports"
+    },
+    {
+      "t": "Policies & Procedures",
+      "href": "/en/sustainability/policies-procedures"
+    },
+    {
+      "t": "Our Foundation",
+      "href": "/en/anadolu-foundation/our-foundation"
+    },
+    {
+      "t": "Activities",
+      "href": "/en/anadolu-foundation/education"
+    },
+    {
+      "t": "TR",
+      "href": "/"
+    },
+    {
+      "t": "RU",
+      "href": "/ru"
+    },
+    {
+      "t": "Career at Anadolu Group",
+      "href": "/en/anadolu-group-career"
+    },
+    {
+      "t": "News From Anadolu Group",
+      "href": "/en/media-center/news-from-anadolu"
+    },
+    {
+      "t": "Contact",
+      "href": "/en/contact-us"
+    },
+    {
+      "t": "Legal Notices",
+      "href": "/en/legals#yasal-uyarilar"
+    },
+    {
+      "t": "Cookie Settings",
+      "href": "javascript:window.cookieSeal.showPopup();"
+    },
+    {
+      "t": "Protection of personal data",
+      "href": "/en/legals"
+    },
+    {
+      "t": "Information society services",
+      "href": "https://e-sirket.mkk.com.tr/?page=company&company=10356#"
+    }
+  ],
+  "footerText": "Overview About Us Our Values Honorary Chairmen Message from the Chairman Message from CEO Management Our Operations Our History Group Companies Retail Group Soft Drinks Group Beer Group Automotive Group Agribusiness, Energy and Industry Group Social Organizations Investor Relations Shareholders and Investor Relations Corporate Governance Sustainability Strategy Reports Policies & Procedures Anadolu Foundation Our Foundation Activities TR RU Career at Anadolu Group News From Anadolu Group Contact Copyright 2024 © Anadolu Group Legal Notices Cookie Settings Protection of personal data Information society services"
+}

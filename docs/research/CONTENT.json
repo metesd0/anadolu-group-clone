@@ -1,0 +1,431 @@
+{
+  "heroSlides": [
+    {
+      "cls": "hero-slider slick-initialized slick-slider slick-dotted",
+      "title": "",
+      "text": "We operate in 20 countries We create shared value We build a better tomorrow Together under a star making a global impac",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/11/09/ag-final-desktop-bayrak-yatay-eng-z4kxot2d.mp4",
+      "img": null
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "We operate in 20 countries",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/11/09/ag-final-desktop-bayrak-yatay-eng-z4kxot2d.mp4",
+      "img": null
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "We operate in 20 countries",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/11/09/ag-final-desktop-bayrak-yatay-eng-z4kxot2d.mp4",
+      "img": null
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "We create shared value",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/10/21/ana-sayfa-video-02video-1rkclwnm.mp4",
+      "img": null
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "We create shared value",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/10/21/ana-sayfa-video-02video-1rkclwnm.mp4",
+      "img": null
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "We build a better tomorrow",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/10/21/ana-sayfa-video-03video-u3suiqeu.mp4",
+      "img": null
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "We build a better tomorrow",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/10/21/ana-sayfa-video-03video-u3suiqeu.mp4",
+      "img": null
+    },
+    {
+      "cls": "slick-slide slick-current slick-active",
+      "title": "",
+      "text": "Together under a star making a global impact",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/10/21/home-banner-4-03gukl02.mp4",
+      "img": null
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "Together under a star making a global impact",
+      "video": "https://data.anadolugroup.com/media-data/videos/2024/10/21/home-banner-4-03gukl02.mp4",
+      "img": null
+    },
+    {
+      "cls": "brands-slider slick-initialized slick-slider",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/migros-14112024-nnx2c5pa.svg"
+    },
+    {
+      "cls": "slick-slide slick-current slick-active",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/migros-14112024-nnx2c5pa.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/migros-14112024-nnx2c5pa.svg"
+    },
+    {
+      "cls": "slick-slide slick-active",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/cci-14112024-tnnzr2im.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/cci-14112024-tnnzr2im.svg"
+    },
+    {
+      "cls": "slick-slide slick-active",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2026/05/07/anadolu-efes-beyaz-wmlcd22z.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2026/05/07/anadolu-efes-beyaz-wmlcd22z.svg"
+    },
+    {
+      "cls": "slick-slide slick-active",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-isuzu-14112024-ssaracyk.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-isuzu-14112024-ssaracyk.svg"
+    },
+    {
+      "cls": "slick-slide slick-active",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/celik-motor-14112024-bnoesrim.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/celik-motor-14112024-bnoesrim.svg"
+    },
+    {
+      "cls": "slick-slide slick-active",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/garenta-14112024-145crtcm.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/garenta-14112024-145crtcm.svg"
+    },
+    {
+      "cls": "slick-slide slick-active",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-motor-14112024-1mkvcrv0.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-motor-14112024-1mkvcrv0.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/togg-14112024-selhhhp2.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/togg-14112024-selhhhp2.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2025/06/23/anadoluetap-14112024-zh1ethfc-1-lcktmhxl.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2025/06/23/anadoluetap-14112024-zh1ethfc-1-lcktmhxl.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/paravani-141124-5q5jtqjs.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/paravani-141124-5q5jtqjs.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/aes-elektrik-ticaret-14112024-mgpmftn4.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/aes-elektrik-ticaret-14112024-mgpmftn4.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/aslancik-enerji-u0na5tl0.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/aslancik-enerji-u0na5tl0.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/adel-14112024-sqhmtxy0.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/adel-14112024-sqhmtxy0.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-foundation-14112024-w3n5w4lx.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-foundation-14112024-w3n5w4lx.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-saglik-merkezi-hastanesi-14112024-bdjb13op.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-saglik-merkezi-hastanesi-14112024-bdjb13op.svg"
+    },
+    {
+      "cls": "slick-slide",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-efes-spor-kulubu-141124-zlv4sdjb.svg"
+    },
+    {
+      "cls": "slide-item",
+      "title": "",
+      "text": "",
+      "video": null,
+      "img": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-efes-spor-kulubu-141124-zlv4sdjb.svg"
+    }
+  ],
+  "heroVideos": [
+    "https://data.anadolugroup.com/media-data/videos/2024/11/09/ag-final-desktop-bayrak-yatay-eng-z4kxot2d.mp4",
+    "https://data.anadolugroup.com/media-data/videos/2024/11/09/ag-final-mobil-bayrak-dikey-eng-mas4of4y.mp4",
+    "https://data.anadolugroup.com/media-data/videos/2024/10/21/ana-sayfa-video-02video-1rkclwnm.mp4",
+    "https://data.anadolugroup.com/media-data/videos/2024/10/21/ana-sayfa-video-03video-u3suiqeu.mp4",
+    "https://data.anadolugroup.com/media-data/videos/2024/10/21/home-banner-4-03gukl02.mp4"
+  ],
+  "heroTitles": [],
+  "display": {
+    "eyebrow": "",
+    "fullText": "ANADOLU GROUP AT A GLANCE The star that links Anatolia to the world and the world to Anatolia Our Group, which was founded by Yazıcı and Özilhan families in 1950, is a driving force of Turkish economy with its financial assets, its strong production capacity and the projects it is involved with. DETAILS 20 countries 80 + companies 100 ,000+ employees 8 different industries ~ 100 production facilities worldwide 2.5 million m2 of production area 6 R&D centers 100 + export countries",
+    "video": "https://data.anadolugroup.com/media-data/videos/2024/11/11/aghol-summary-background-1-dqi4jshf.mp4",
+    "bgImages": [],
+    "links": [
+      {
+        "t": "DETAILS",
+        "href": "https://www.anadolugroup.com/en/about-us"
+      }
+    ],
+    "imgs": []
+  },
+  "brandItems": [],
+  "brandsText": "OUR COMPANIES AT A GLANCE Migros shapes the future of retail. WEB SITE CCI offers a wide range of beverages to population base of 600 million people. WEB SITE Anadolu Efes adds +1 value to every aspect of life. WEB SITE Anadolu Isuzu leaves a strong mark on every kilometer in Türkiye and the world f",
+  "years": {
+    "title": "75 Years of Anadolu Group!",
+    "text": "75 Years of Anadolu Group! 75 years ago, our founders Kamil Yazıcı and İzzet Özilhan set out on their journey, believing that a strong venture that would stand the test of time could only be built on collective intelligence, trust, and values. From our founding to the present day, we have been working with the same inspiration and sense of responsibility. For 75 years, we have been producing together, making an impact together, and building a better tomorrow together. WATCH OUR 75TH ANNIVERSARY FILM",
+    "iframe": null,
+    "bg": null
+  },
+  "newsCards": [
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/06/17/ag-responsible-webhaber-gorseli-rcitguis-sm.jpg",
+      "alt": "Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand",
+      "title": "Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand",
+      "text": "Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand Positioning sustainability as one of its three transformative strategic priorities, Anadolu Efes has become the first beverage company to be admitted to the Responsible® Program. La",
+      "link": "https://www.anadolugroup.com/en/media-center/news-from-anadolu-group/anadolu-efes/anadolu-efes-becomes-the-first-beverage-company-to-earn-the-responsible-brand/c-4007"
+    },
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/06/17/ag-responsible-webhaber-gorseli-rcitguis-sm.jpg",
+      "alt": "Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand",
+      "title": "Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand",
+      "text": ""
+    },
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/06/17/ag-responsible-webhaber-gorseli-rcitguis-sm.jpg",
+      "alt": "Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand",
+      "title": "Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand",
+      "text": ""
+    },
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/03/12/kizilay-yatay-f4xqas5f-sm.png",
+      "alt": "Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent",
+      "title": "Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent",
+      "text": "Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent For more than 75 years, Anadolu Group has believed in being an active part of the communities where it operates. As we create value for millions",
+      "link": "https://www.anadolugroup.com/en/media-center/news-from-anadolu-group/anadolu-group/aid-prepared-by-anadolu-volunteers-delivered-to-people-in-need-in-gaza-with-the-support-of-the-turkish-red-crescent/c-3926"
+    },
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/03/12/kizilay-yatay-f4xqas5f-sm.png",
+      "alt": "Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent",
+      "title": "Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent",
+      "text": ""
+    },
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/03/12/kizilay-yatay-f4xqas5f-sm.png",
+      "alt": "Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent",
+      "title": "Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent",
+      "text": ""
+    },
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/03/06/ag-finansal-sonuclar-haber-gorseli-02-0kpm0301-sm.jpg",
+      "alt": "Anadolu Group Grows with a Diversified Portfolio and Financial Discipline",
+      "title": "Anadolu Group Grows with a Diversified Portfolio and Financial Discipline",
+      "text": "Anadolu Group Grows with a Diversified Portfolio and Financial Discipline Anadolu Group closed 2025 with a strong performance despite geopolitical tensions and macroeconomic challenges. The Group’s sales revenues increased by 6.2% to TRY 707.2 billion in 2025,",
+      "link": "https://www.anadolugroup.com/en/media-center/news-from-anadolu-group/anadolu-group/anadolu-group-grows-with-a-diversified-portfolio-and-financial-discipline/c-3920"
+    },
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/03/06/ag-finansal-sonuclar-haber-gorseli-02-0kpm0301-sm.jpg",
+      "alt": "Anadolu Group Grows with a Diversified Portfolio and Financial Discipline",
+      "title": "Anadolu Group Grows with a Diversified Portfolio and Financial Discipline",
+      "text": ""
+    },
+    {
+      "img": "https://data.anadolugroup.com/media-data/images/2026/03/06/ag-finansal-sonuclar-haber-gorseli-02-0kpm0301-sm.jpg",
+      "alt": "Anadolu Group Grows with a Diversified Portfolio and Financial Discipline",
+      "title": "Anadolu Group Grows with a Diversified Portfolio and Financial Discipline",
+      "text": ""
+    }
+  ],
+  "newsHead": "NEWS FROM ANADOLU GROUP Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand Positioning sustainability as one of its three transformative strategic priorities, Anadolu Efes has become the first beverage company to be admitted to the Responsible® Program. Launched by the Republic of Türkiye Ministry of Trade,the program supports companies in aligning with the European Green Deal. Following a comprehensive evaluation of its sustainability performance, green transformation initiatives, and corporate maturity,Anadolu Efes has also earned the right to use the Responsible® brand. 20/05/2026 Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent For more than 75 years, Anadolu Group has believed in being an active part of the communities where it operates. As we create value for millions of people across a wide geography, we continue to act with a clear purpose: building a better tomorrow. 12/03/2026 Anadolu Group Grows with a Diversified Portfolio and Financial Discipline Anadolu Group closed 2025 with a strong performance despite geopolitical tensions and macroeconomic challenges. The Group’s sales revenues increased by 6.2% to TRY 707.2 billion in 2025, while EBITDA rose by 5.8% to TRY 69.2 billion. Commenting on the results, Anadolu Group CEO Burak Başarır said: “Our diversified portfolio spanning multiple sectors and geographies, combined with disciplined execution and operational agility, allowed us to navigate a challenging environment and continue creating value for our stakeholders throughout the year. we remain committed to advancing our strategic growth ambitions in 2026 and to making meaningful progress toward our Vision 2035 goals”. 06/03/2026 SEE ALL",
+  "bannerImgs": [
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2024/11/11/yatirimci-iliskileri-kategori-gorsel-fcszedr5-md.png",
+      "alt": "Investor Relations"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2024/10/25/strateji-hp4ffpey-md.png",
+      "alt": "Sustainability"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2024/10/21/banner-aghol-family-l0pldsep-md.png",
+      "alt": "By getting strength from the synergy created through diversity,"
+    }
+  ],
+  "bannerLinks": [
+    {
+      "t": "Investor Relations",
+      "href": "https://www.anadolugroup.com/en/investor-relations/ownership-structure#icerik",
+      "img": null
+    },
+    {
+      "t": "Sustainability",
+      "href": "https://www.anadolugroup.com/en/sustainability",
+      "img": null
+    },
+    {
+      "t": "DETAILS",
+      "href": "https://www.anadolugroup.com/en/anadolu-group-career",
+      "img": null
+    }
+  ],
+  "bannerText": "Investor Relations Investor Relations Sustainability Sustainability By getting strength from the synergy created through diversity, we operate in 20 countries with over 100,000 employees DETAILS",
+  "logoColor": [
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/07/anadolu-grubu-en-beyaz-kwacrclk.svg",
+      "alt": "Anadolu Group Logo",
+      "cls": "negative"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/07/anadolu-grubu-en-renkli-0sap02ge.svg",
+      "alt": "Anadolu Group Logo",
+      "cls": "colorful"
+    }
+  ]
+}

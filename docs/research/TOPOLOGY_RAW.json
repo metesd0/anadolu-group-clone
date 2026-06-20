@@ -1,0 +1,36 @@
+{
+  "url": "https://www.anadolugroup.com/en",
+  "blocks": [
+    {
+      "depth": 0,
+      "tag": "div",
+      "cls": "",
+      "id": "cookieseal-banner",
+      "y": 830,
+      "h": 70,
+      "headings": [],
+      "imgs": 0,
+      "videos": 0,
+      "iframes": 0
+    },
+    {
+      "depth": 0,
+      "tag": "div",
+      "cls": "page",
+      "id": null,
+      "y": 0,
+      "h": 6585,
+      "headings": [
+        "The star that links Anatolia to the world and the world to Anatolia",
+        "Migros shapes the future of retail.",
+        "CCI offers a wide range of beverages to population base of 600 million people.",
+        "Anadolu Efes adds +1 value to every aspect of life.",
+        "Anadolu Isuzu leaves a strong mark on every kilometer in Türkiye and the world for 40 years.",
+        "Çelik Motor is one of the pioneering companies in the automotive sector in Türkiye."
+      ],
+      "imgs": 28,
+      "videos": 6,
+      "iframes": 1
+    }
+  ]
+}

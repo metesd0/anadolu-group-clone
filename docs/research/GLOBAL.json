@@ -1,0 +1,192 @@
+{
+  "title": "Anadolu Group",
+  "lang": "en",
+  "sampleFonts": {
+    "h1": {
+      "fontFamily": "Aeonik, sans-serif",
+      "fontSize": "64px",
+      "fontWeight": "500",
+      "lineHeight": "64px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "h3": {
+      "fontFamily": "Aeonik, sans-serif",
+      "fontSize": "64px",
+      "fontWeight": "500",
+      "lineHeight": "72px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "h4": {
+      "fontFamily": "Aeonik, sans-serif",
+      "fontSize": "54px",
+      "fontWeight": "500",
+      "lineHeight": "54px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "p": {
+      "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "21px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "a": {
+      "fontFamily": "Aeonik, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "color": "rgb(33, 37, 41)"
+    },
+    "span": {
+      "fontFamily": "icomoon",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "button": {
+      "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "lineHeight": "21px",
+      "color": "rgb(255, 255, 255)"
+    },
+    "li": {
+      "fontFamily": "Aeonik, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "color": "rgb(33, 37, 41)"
+    }
+  },
+  "topColors": [
+    [
+      "rgb(33, 37, 41)",
+      427
+    ],
+    [
+      "rgb(255, 255, 255)",
+      259
+    ],
+    [
+      "rgb(0, 0, 0)",
+      77
+    ],
+    [
+      "rgb(234, 0, 41)",
+      36
+    ],
+    [
+      "rgb(13, 110, 253)",
+      35
+    ],
+    [
+      "rgb(79, 88, 89)",
+      15
+    ],
+    [
+      "rgba(255, 255, 255, 0.5)",
+      9
+    ],
+    [
+      "rgb(178, 182, 183)",
+      3
+    ]
+  ],
+  "topBackgrounds": [
+    [
+      "rgb(255, 255, 255)",
+      13
+    ],
+    [
+      "rgba(255, 255, 255, 0.24)",
+      13
+    ],
+    [
+      "rgba(0, 0, 0, 0.4)",
+      8
+    ],
+    [
+      "rgb(234, 0, 41)",
+      6
+    ],
+    [
+      "rgb(220, 53, 69)",
+      3
+    ],
+    [
+      "rgba(0, 0, 0, 0.7)",
+      2
+    ],
+    [
+      "rgb(244, 244, 244)",
+      1
+    ],
+    [
+      "rgb(65, 64, 66)",
+      1
+    ],
+    [
+      "rgba(255, 255, 255, 0.25)",
+      1
+    ],
+    [
+      "rgba(0, 0, 0, 0.6)",
+      1
+    ]
+  ],
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+    "https://www.anadolugroup.com/dist/css/main.css?v=3bVs3HUzomkypmNQyT4wpR5OD-ErFZUmXiOatHg523A",
+    "https://assets.cookieseal.com/cookie-seal.css"
+  ],
+  "fontFaceFamilies": [
+    "\"Times New Roman\"",
+    "Aeonik, sans-serif",
+    "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "icomoon",
+    "\"object-fit: cover\""
+  ],
+  "favicons": [
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.anadolugroup.com/dist/images/favico/apple-touch-icon.png",
+      "sizes": "180x180"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.anadolugroup.com/dist/images/favico/favicon-32x32.png",
+      "sizes": "32x32"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.anadolugroup.com/dist/images/favico/favicon-16x16.png",
+      "sizes": "16x16"
+    },
+    {
+      "rel": "manifest",
+      "href": "https://www.anadolugroup.com/dist/images/favico/site.webmanifest",
+      "sizes": ""
+    },
+    {
+      "rel": "mask-icon",
+      "href": "https://www.anadolugroup.com/dist/images/favico/safari-pinned-tab.svg",
+      "sizes": ""
+    }
+  ],
+  "meta": {
+    "description": "Anadolu Group operates in 8 industries, in 20 countries with more than 80 companies, more than 90 production facilities, 6 R&D centers and more than 100,000 employees.",
+    "ogImage": "https://data.anadolugroup.com/media-data/images/2024/12/02/anadolu-og-gorsel-square-en-01-n5hotnu5-md.jpg"
+  },
+  "stylesheets": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+    "https://www.anadolugroup.com/dist/css/main.css?v=3bVs3HUzomkypmNQyT4wpR5OD-ErFZUmXiOatHg523A",
+    "https://assets.cookieseal.com/cookie-seal.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WQ033LP2GP",
+    "https://assets.cookieseal.com/cookie-seal.js",
+    "https://player.vimeo.com/api/player.js",
+    "https://www.anadolugroup.com/dist/js/main.js?v=ArHTnvv_17g1LrmdBf3u2bKPvV3Ka92W-25ujJmBKts"
+  ]
+}

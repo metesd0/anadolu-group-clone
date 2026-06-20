@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anadolu Group</title>
+<meta name="description" content="Anadolu Group operates in 8 industries, in 20 countries with more than 80 companies, more than 90 production facilities, 6 R&D centers and more than 100,000 employees." />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/variables.css" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ============ Header ============ -->
+<header class="main-header" id="header">
+  <div class="container">
+    <div class="header-left">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span class="bars"><span></span><span></span><span></span></span> MENU
+      </button>
+    </div>
+    <a href="#" class="brand-logo wordmark" aria-label="Anadolu Group">
+      <span class="star">✦</span> ANADOLU <b>GROUP</b>
+    </a>
+    <div class="header-right">
+      <nav class="lang">
+        <a href="#">TR</a><span class="sep">/</span>
+        <a href="#">RU</a><span class="sep">/</span>
+        <a href="#" class="active">EN</a>
+      </nav>
+      <button class="icon-btn" aria-label="Search">⌕</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ Mega menu ============ -->
+<div class="nav-overlay" id="navOverlay">
+  <button class="close" id="navClose" aria-label="Close menu">×</button>
+  <div class="nav-cols">
+    <div class="nav-col">
+      <h4>Overview</h4>
+      <a href="#">About Us</a><a href="#">Our Values</a><a href="#">Honorary Chairmen</a>
+      <a href="#">Message from the Chairman</a><a href="#">Message from CEO</a>
+      <a href="#">Management</a><a href="#">Our Operations</a><a href="#">Our History</a>
+    </div>
+    <div class="nav-col">
+      <h4>Group Companies</h4>
+      <a href="#">Retail Group</a><a href="#">Soft Drinks Group</a><a href="#">Beer Group</a>
+      <a href="#">Automotive Group</a><a href="#">Agribusiness, Energy and Industry Group</a>
+      <a href="#">Social Organizations</a>
+    </div>
+    <div class="nav-col">
+      <h4>Investor Relations</h4>
+      <a href="#">Shareholders and Investor Relations</a><a href="#">Corporate Governance</a>
+      <h4 style="margin-top:28px">Sustainability</h4>
+      <a href="#">Strategy</a><a href="#">Reports</a><a href="#">Policies &amp; Procedures</a>
+    </div>
+    <div class="nav-col">
+      <h4>Anadolu Foundation</h4>
+      <a href="#">Our Foundation</a><a href="#">Activities</a>
+      <h4 style="margin-top:28px">More</h4>
+      <a href="#">Career at Anadolu Group</a><a href="#">News From Anadolu Group</a><a href="#">Contact</a>
+    </div>
+  </div>
+</div>
+
+<main class="main-content">
+<div class="homepage">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-slides">
+      <div class="hero-slide s1 active"></div>
+      <div class="hero-slide s2"></div>
+      <div class="hero-slide s3"></div>
+      <div class="hero-slide s4"></div>
+    </div>
+    <div class="hero-caption">
+      <div class="container"><h1 id="heroTitle">We operate in 20 countries</h1></div>
+    </div>
+    <div class="hero-dots" id="heroDots">
+      <button class="active" data-i="0" data-title="We operate in 20 countries">1</button>
+      <button data-i="1" data-title="We create shared value">2</button>
+      <button data-i="2" data-title="We build a better tomorrow">3</button>
+      <button data-i="3" data-title="Together under a star making a global impact">4</button>
+    </div>
+    <div class="brand-strip">
+      <div class="container"><div class="label">Group Companies &amp; Social Organizations</div></div>
+      <div class="marquee">
+        <div class="marquee-track" id="marqueeTrack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ At a glance ============ -->
+  <section class="glance reveal">
+    <div class="container">
+      <span class="eyebrow">Anadolu Group at a glance</span>
+      <h2>The star that links Anatolia to the world and the world to Anatolia</h2>
+      <p class="intro">Our Group, which was founded by Yazıcı and Özilhan families in 1950, is a driving force of the Turkish economy with its financial assets, its strong production capacity and the projects it is involved with.</p>
+      <a href="#" class="btn-line">Details</a>
+      <div class="stats reveal stagger">
+        <div class="stat"><div class="num">20</div><div class="lbl">countries</div></div>
+        <div class="stat"><div class="num">80<small>+</small></div><div class="lbl">companies</div></div>
+        <div class="stat"><div class="num">100,000<small>+</small></div><div class="lbl">employees</div></div>
+        <div class="stat"><div class="num">8</div><div class="lbl">different industries</div></div>
+        <div class="stat"><div class="num">~100</div><div class="lbl">production facilities worldwide</div></div>
+        <div class="stat"><div class="num">2.5M<small> m²</small></div><div class="lbl">of production area</div></div>
+        <div class="stat"><div class="num">6</div><div class="lbl">R&amp;D centers</div></div>
+        <div class="stat"><div class="num">100<small>+</small></div><div class="lbl">export countries</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Companies ============ -->
+  <section class="companies" id="companies">
+    <div class="company-slides" id="companySlides"></div>
+    <div class="company-count"><b id="compCur">01</b> / <span id="compTotal">05</span></div>
+    <div class="company-nav">
+      <button id="compPrev" aria-label="Previous">‹</button>
+      <button id="compNext" aria-label="Next">›</button>
+    </div>
+  </section>
+
+  <!-- ============ 75 years ============ -->
+  <section class="anniversary reveal">
+    <div class="container">
+      <h2>75 Years of Anadolu Group!</h2>
+      <p>75 years ago, our founders Kamil Yazıcı and İzzet Özilhan set out on their journey, believing that a strong venture that would stand the test of time could only be built on collective intelligence, trust, and values. For 75 years, we have been producing together, making an impact together, and building a better tomorrow together.</p>
+      <button class="play-btn" id="playAnniversary">
+        <span class="circle"></span> Watch our 75th anniversary film
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ News ============ -->
+  <section class="news reveal">
+    <div class="container">
+      <div class="news-head">
+        <div><span class="eyebrow">News from Anadolu Group</span><h2>Latest news</h2></div>
+        <a href="#" class="btn-line">See all</a>
+      </div>
+      <div class="news-grid reveal stagger">
+        <article class="news-card">
+          <a href="#"><div class="thumb ph ph-a"></div></a>
+          <div class="date">20/05/2026</div>
+          <h3>Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand</h3>
+          <p>Positioning sustainability as one of its three transformative strategic priorities, Anadolu Efes has become the first beverage company to be admitted to the Responsible® Program.</p>
+        </article>
+        <article class="news-card">
+          <a href="#"><div class="thumb ph ph-b"></div></a>
+          <div class="date">12/03/2026</div>
+          <h3>Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza</h3>
+          <p>For more than 75 years, Anadolu Group has believed in being an active part of the communities where it operates, acting with a clear purpose: building a better tomorrow.</p>
+        </article>
+        <article class="news-card">
+          <a href="#"><div class="thumb ph ph-c"></div></a>
+          <div class="date">06/03/2026</div>
+          <h3>Anadolu Group Grows with a Diversified Portfolio and Financial Discipline</h3>
+          <p>Anadolu Group closed 2025 with a strong performance despite geopolitical tensions and macroeconomic challenges, with sales revenues increasing by 6.2% to TRY 707.2 billion.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Image banner ============ -->
+  <section class="image-banner-container reveal">
+    <div class="banner-cards reveal stagger">
+      <a class="bcard ph ph-d" href="#"><span>Investor Relations</span></a>
+      <a class="bcard ph ph-e" href="#"><span>Sustainability</span></a>
+    </div>
+    <div class="family-banner ph ph-f">
+      <div class="container">
+        <p>By getting strength from the synergy created through diversity, we operate in 20 countries with over 100,000 employees</p>
+        <a href="#" class="btn-line">Details</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-top reveal stagger">
+      <div class="footer-brand">
+        <span class="wordmark"><span class="star">✦</span> ANADOLU <b>GROUP</b></span>
+      </div>
+      <div class="footer-col">
+        <h4>Overview</h4>
+        <a href="#">About Us</a><a href="#">Our Values</a><a href="#">Management</a>
+        <a href="#">Our Operations</a><a href="#">Our History</a>
+      </div>
+      <div class="footer-col">
+        <h4>Group Companies</h4>
+        <a href="#">Retail Group</a><a href="#">Soft Drinks Group</a><a href="#">Beer Group</a>
+        <a href="#">Automotive Group</a><a href="#">Social Organizations</a>
+      </div>
+      <div class="footer-col">
+        <h4>Investor Relations</h4>
+        <a href="#">Shareholders</a><a href="#">Corporate Governance</a>
+        <a href="#">Sustainability</a><a href="#">Reports</a>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <a href="#">Anadolu Foundation</a><a href="#">Career</a>
+        <a href="#">News From Anadolu Group</a><a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright 2024 © Anadolu Group</span>
+      <div class="links">
+        <a href="#">Legal Notices</a><a href="#">Cookie Settings</a>
+        <a href="#">Protection of personal data</a><a href="#">Information society services</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ Video modal ============ -->
+<div class="modal" id="videoModal">
+  <button class="close" id="modalClose" aria-label="Close">×</button>
+  <div class="frame" id="modalFrame"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

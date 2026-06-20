@@ -1,0 +1,27 @@
+{
+  "header": {
+    "cls": "main-header transparent",
+    "h": 112,
+    "pos": "fixed"
+  },
+  "sections": [
+    {
+      "tag": "div",
+      "cls": "homepage",
+      "id": null,
+      "y": 0,
+      "h": 5916,
+      "w": 1440,
+      "bg": "rgba(0, 0, 0, 0)",
+      "h2": [
+        "The star that links Anatolia to the world and the world to Anatolia",
+        "75 Years of Anadolu Group!",
+        "we operate in 20 countries with over 100,000 employees"
+      ],
+      "text": "We operate in 20 countries We create shared value We build a better tomorrow Together under a star making a global impact 1 2 3 4 GROUP COMPANIES & SOCIAL ORGAN",
+      "imgs": 25,
+      "vids": 6,
+      "ifr": 1
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "images": [
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/07/anadolu-grubu-en-beyaz-kwacrclk.svg",
+      "alt": "Anadolu Group Logo",
+      "w": 300,
+      "h": 124,
+      "srcset": null,
+      "parentClass": "navbar-brand animate__animated animate__fadeInDown",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/07/anadolu-grubu-en-renkli-0sap02ge.svg",
+      "alt": "Anadolu Group Logo",
+      "w": 300,
+      "h": 124,
+      "srcset": null,
+      "parentClass": "navbar-brand animate__animated animate__fadeInDown",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/migros-14112024-nnx2c5pa.svg",
+      "alt": "Migros",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/cci-14112024-tnnzr2im.svg",
+      "alt": "CCI",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2026/05/07/anadolu-efes-beyaz-wmlcd22z.svg",
+      "alt": "Anadolu Efes",
+      "w": 54,
+      "h": 46,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-isuzu-14112024-ssaracyk.svg",
+      "alt": "Anadolu Isuzu",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/celik-motor-14112024-bnoesrim.svg",
+      "alt": "Çelik Motor",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/garenta-14112024-145crtcm.svg",
+      "alt": "Garenta",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-motor-14112024-1mkvcrv0.svg",
+      "alt": "Anadolu Motor",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/togg-14112024-selhhhp2.svg",
+      "alt": "Togg",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2025/06/23/anadoluetap-14112024-zh1ethfc-1-lcktmhxl.svg",
+      "alt": "Anadolu Etap",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/paravani-141124-5q5jtqjs.svg",
+      "alt": "Anadolu Kafkasya - GUE - PARAVANİ",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/aes-elektrik-ticaret-14112024-mgpmftn4.svg",
+      "alt": "AES",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "slide-item",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/aslancik-enerji-u0na5tl0.svg",
+      "alt": "Aslancık Elektrik Üretim A.Ş.",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/adel-14112024-sqhmtxy0.svg",
+      "alt": "Adel Kalemcilik",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-foundation-14112024-w3n5w4lx.svg",
+      "alt": "Anadolu Foundation",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-saglik-merkezi-hastanesi-14112024-bdjb13op.svg",
+      "alt": "Anadolu Sağlık Merkezi",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/14/anadolu-efes-spor-kulubu-141124-zlv4sdjb.svg",
+      "alt": "AESK",
+      "w": 160,
+      "h": 72,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2026/06/17/ag-responsible-webhaber-gorseli-rcitguis-sm.jpg",
+      "alt": "Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand",
+      "w": 600,
+      "h": 264,
+      "srcset": null,
+      "parentClass": "card-img",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2026/05/07/anadolu-efes-mavi-ymv1dwf4.svg",
+      "alt": "Anadolu Efes",
+      "w": 39,
+      "h": 33,
+      "srcset": null,
+      "parentClass": "brand",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2026/03/12/kizilay-yatay-f4xqas5f-sm.png",
+      "alt": "Aid Prepared by Anadolu Volunteers Delivered to People in Need in Gaza with the Support of the Turkish Red Crescent",
+      "w": 598,
+      "h": 264,
+      "srcset": null,
+      "parentClass": "card-img",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2025/06/30/anadolu-grubu-en-renkli-kucuk-olcek-p3xqtmfk.svg",
+      "alt": "Anadolu Group",
+      "w": 217,
+      "h": 90,
+      "srcset": null,
+      "parentClass": "brand",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2026/03/06/ag-finansal-sonuclar-haber-gorseli-02-0kpm0301-sm.jpg",
+      "alt": "Anadolu Group Grows with a Diversified Portfolio and Financial Discipline",
+      "w": 599,
+      "h": 281,
+      "srcset": null,
+      "parentClass": "card-img",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2025/06/30/anadolu-grubu-en-renkli-kucuk-olcek-p3xqtmfk.svg",
+      "alt": "Anadolu Group",
+      "w": 217,
+      "h": 90,
+      "srcset": null,
+      "parentClass": "brand",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2024/11/11/yatirimci-iliskileri-kategori-gorsel-fcszedr5-md.png",
+      "alt": "Investor Relations",
+      "w": 899,
+      "h": 337,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2024/10/25/strateji-hp4ffpey-md.png",
+      "alt": "Sustainability",
+      "w": 899,
+      "h": 503,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/images/2024/10/21/banner-aghol-family-l0pldsep-md.png",
+      "alt": "By getting strength from the synergy created through diversity,",
+      "w": 752,
+      "h": 450,
+      "srcset": null,
+      "parentClass": "",
+      "position": "static",
+      "zIndex": "auto"
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/others/2024/11/07/anadolu-grubu-en-beyaz-kwacrclk.svg",
+      "alt": "Anadolu Group Logo",
+      "w": 300,
+      "h": 124,
+      "srcset": null,
+      "parentClass": "holding-logo animate__animated",
+      "position": "static",
+      "zIndex": "auto"
+    }
+  ],
+  "videos": [
+    {
+      "src": "https://data.anadolugroup.com/media-data/videos/2024/11/09/ag-final-desktop-bayrak-yatay-eng-z4kxot2d.mp4",
+      "poster": null,
+      "autoplay": false,
+      "loop": false,
+      "muted": true
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/videos/2024/11/09/ag-final-mobil-bayrak-dikey-eng-mas4of4y.mp4",
+      "poster": null,
+      "autoplay": false,
+      "loop": false,
+      "muted": true
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/videos/2024/10/21/ana-sayfa-video-02video-1rkclwnm.mp4",
+      "poster": null,
+      "autoplay": false,
+      "loop": false,
+      "muted": true
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/videos/2024/10/21/ana-sayfa-video-03video-u3suiqeu.mp4",
+      "poster": null,
+      "autoplay": false,
+      "loop": false,
+      "muted": true
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/videos/2024/10/21/home-banner-4-03gukl02.mp4",
+      "poster": null,
+      "autoplay": false,
+      "loop": false,
+      "muted": true
+    },
+    {
+      "src": "https://data.anadolugroup.com/media-data/videos/2024/11/11/aghol-summary-background-1-dqi4jshf.mp4",
+      "poster": null,
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    }
+  ],
+  "iframes": [
+    {
+      "src": "https://player.vimeo.com/video/1143093643?badge=0&autopause=0&player_id=0&app_id=58479",
+      "title": "75 Years of Anadolu Group!"
+    }
+  ],
+  "backgroundImages": [
+    "https://data.anadolugroup.com/media-data/images/2024/11/18/migros-slider-en-qxzean1u-xl.jpg",
+    "https://data.anadolugroup.com/media-data/images/2025/12/22/aghol-ad-a1n5mvpp-xl.jpg"
+  ],
+  "svgCount": 0
+}

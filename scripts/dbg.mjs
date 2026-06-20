@@ -1,0 +1,14 @@
+import { chromium } from 'playwright';
+import path from 'node:path'; import { pathToFileURL } from 'node:url';
+const url = pathToFileURL(path.resolve('index.html')).href;
+const b = await chromium.launch();
+const p = await b.newPage({ viewport:{width:1440,height:900} });
+const errs=[]; p.on('console',m=>{ if(m.type()==='error') errs.push(m.text()); });
+p.on('pageerror',e=>errs.push('PAGEERR '+e.message));
+await p.goto(url,{waitUntil:'load'}); await p.waitForTimeout(2000);
+await p.evaluate(async()=>{const h=document.body.scrollHeight;for(let y=0;y<h;y+=400){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,60));}window.scrollTo(0,0);});
+await p.waitForTimeout(500);
+const info = await p.evaluate(()=>['.hero','.glance','.companies','.anniversary','.news','.image-banner-container','.main-footer'].map(s=>{const e=document.querySelector(s);if(!e)return[s,'MISSING'];const r=e.getBoundingClientRect();return [s, Math.round(r.top+scrollY), 'h='+Math.round(r.height), 'op='+getComputedStyle(e).opacity, 'reveal='+e.classList.contains('reveal'),'in='+e.classList.contains('in')];}));
+console.log(JSON.stringify(info,null,1));
+console.log('ERRORS:', errs.slice(0,10));
+await b.close();

@@ -1,0 +1,99 @@
+{
+  "header": {
+    "cls": "main-header transparent",
+    "h": 112,
+    "pos": "fixed"
+  },
+  "sections": [
+    {
+      "tag": "div",
+      "cls": "hero",
+      "id": null,
+      "y": 0,
+      "h": 900,
+      "w": 1440,
+      "bg": "rgba(0, 0, 0, 0.7)",
+      "h2": [],
+      "text": "We operate in 20 countries We create shared value We build a better tomorrow Together under a star making a global impact 1 2 3 4 GROUP COMPANIES & SOCIAL ORGAN",
+      "imgs": 16,
+      "vids": 5,
+      "ifr": 0
+    },
+    {
+      "tag": "div",
+      "cls": "aghol-display",
+      "id": "icerik",
+      "y": 900,
+      "h": 1288,
+      "w": 1440,
+      "bg": "rgba(0, 0, 0, 0)",
+      "h2": [
+        "The star that links Anatolia to the world and the world to Anatolia"
+      ],
+      "text": "ANADOLU GROUP AT A GLANCE The star that links Anatolia to the world and the world to Anatolia Our Group, which was founded by Yazıcı and Özilhan families in 195",
+      "imgs": 0,
+      "vids": 1,
+      "ifr": 0
+    },
+    {
+      "tag": "div",
+      "cls": "brands",
+      "id": null,
+      "y": 2188,
+      "h": 900,
+      "w": 1440,
+      "bg": "rgba(0, 0, 0, 0.7)",
+      "h2": [],
+      "text": "OUR COMPANIES AT A GLANCE Migros shapes the future of retail. WEB SITE CCI offers a wide range of beverages to population base of 600 million people. WEB SITE A",
+      "imgs": 0,
+      "vids": 0,
+      "ifr": 0
+    },
+    {
+      "tag": "div",
+      "cls": "aghol-ad",
+      "id": null,
+      "y": 3088,
+      "h": 900,
+      "w": 1440,
+      "bg": "rgba(0, 0, 0, 0)",
+      "h2": [
+        "75 Years of Anadolu Group!"
+      ],
+      "text": "75 Years of Anadolu Group! 75 years ago, our founders Kamil Yazıcı and İzzet Özilhan set out on their journey, believing that a strong venture that would stand ",
+      "imgs": 0,
+      "vids": 0,
+      "ifr": 0
+    },
+    {
+      "tag": "div",
+      "cls": "aghol-news",
+      "id": null,
+      "y": 3988,
+      "h": 924,
+      "w": 1440,
+      "bg": "rgba(0, 0, 0, 0)",
+      "h2": [],
+      "text": "NEWS FROM ANADOLU GROUP Anadolu Efes Becomes the First Beverage Company to Earn the Responsible® Brand Positioning sustainability as one of its three transforma",
+      "imgs": 6,
+      "vids": 0,
+      "ifr": 0
+    },
+    {
+      "tag": "div",
+      "cls": "image-banner-container",
+      "id": null,
+      "y": 4888,
+      "h": 1028,
+      "w": 1440,
+      "bg": "rgba(0, 0, 0, 0)",
+      "h2": [
+        "we operate in 20 countries with over 100,000 employees"
+      ],
+      "text": "Investor Relations Investor Relations Sustainability Sustainability By getting strength from the synergy created through diversity, we operate in 20 countries w",
+      "imgs": 3,
+      "vids": 0,
+      "ifr": 0
+    }
+  ]
+}

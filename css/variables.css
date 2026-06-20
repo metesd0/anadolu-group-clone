@@ -1,0 +1,22 @@
+/* Design tokens extracted from anadolugroup.com/en */
+:root {
+  --ag-red: #ea0029;
+  --ag-red-dark: #c8001f;
+  --ag-ink: #212529;
+  --ag-grey: #4f5859;
+  --ag-grey-light: #b2b6b7;
+  --ag-bg: #ffffff;
+  --ag-bg-soft: #f4f4f4;
+  --ag-black: #000000;
+  --ag-white: #ffffff;
+
+  --font-head: "Inter", "Aeonik", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --header-h: 112px;
+  --container: 1320px;
+  --gutter: 24px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-card: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
